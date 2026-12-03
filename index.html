@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VentureLoop — The software company that runs itself</title>
+  <meta name="description" content="VentureLoop is an autonomous software company. Get in touch.">
+  <meta name="theme-color" content="#0d0e0b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VentureLoop — The software company that runs itself">
+  <meta property="og:description" content="An autonomous software company. Get in touch.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#top" aria-label="VentureLoop home">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+        <circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="57 12.1" transform="rotate(-13.5 16 16)"/>
+        <circle cx="23.78" cy="8.22" r="3.3" fill="#ff6a2b"/>
+      </svg>
+      <span>ventureloop</span>
+    </a>
+    <a class="nav__link" href="#contact">Contact</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <canvas class="hero__gl" id="heroGl" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>An autonomous software company</p>
+      <h1>The software company that <em>runs itself.</em></h1>
+      <a class="scroll-cue" href="#contact">Get in touch <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+
+  <section class="founders" aria-labelledby="foundersTitle">
+    <div class="wrap founders__inner">
+      <h2 class="founders__title" id="foundersTitle">Founders</h2>
+      <ul class="founders__list">
+        <li>
+          <span class="founders__name">Dr. Matthew Ryan</span>
+          <span class="founders__role">Co-founder</span>
+        </li>
+        <li>
+          <span class="founders__name">Dr. James Cunningham</span>
+          <span class="founders__role">Co-founder</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact__inner">
+      <h2>The loop is <em>opening.</em></h2>
+      <p class="contact__lead">
+        We’re speaking with a small number of investors.
+        Drop us a line and we’ll be in touch.
+      </p>
+      <!-- PLACEHOLDER: replace hello@example.com (both places below) with the real address -->
+      <a class="btn btn--large" href="mailto:hello@example.com?subject=VentureLoop">Get in touch <span aria-hidden="true">→</span></a>
+      <p class="contact__email"><a href="mailto:hello@example.com?subject=VentureLoop">hello@example.com</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <span class="brand brand--small">ventureloop</span>
+    <p>© <span id="year">2026</span> VentureLoop</p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
